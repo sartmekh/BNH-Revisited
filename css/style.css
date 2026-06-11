@@ -1,0 +1,31 @@
+
+body {
+    text-align: center;
+}
+
+ul{
+    text-align: left;
+    width: 200px;
+    margin: 0 30% 0 33%;
+    padding: 0;
+}
+
+hr{
+    width: 50%;
+}
+.wrapper{
+    margin: auto;
+    max-width: 500px;
+}
+
+#hidden {
+    display: none;
+
+}
+
+.results {
+    background-color: lightgray;
+    border: 1px solid black;
+    width: 50%;
+    margin: auto;
+}
